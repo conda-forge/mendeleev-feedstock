@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mendeleev
-  version: 1.4.0
+  version: "1.5.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 24d8989131aedaacb3eae0dfb9b47f7e0a2dec82f60a67c2ee485754b478a613
+  sha256: dca2fa00fcf16636d2c839b7a46cf304ead6d9b7c67dcd44f54b7c31dcae9583
 
 build:
   number: 0
@@ -38,12 +38,10 @@ requirements:
     - numpy >=2.0.0,<3.0.0
     - pandas >=2.1
     - sqlalchemy >=1.4.0
-    - pyfiglet >=0.8.0.post1,<0.9.0
+    - pyfiglet >=1.0,<2
     - colorama >=0.4.6,<0.5.0
     - pygments >=2.11.2,<3.0.0
     - pydantic >=2.12.0,<3.0.0
-    - setuptools <80
-
 tests:
   - python:
       imports:
