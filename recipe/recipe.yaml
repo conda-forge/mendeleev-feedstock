@@ -30,7 +30,7 @@ requirements:
     - pandas
     - numpy
     - poetry
-    - setuptools <80
+    - hatchling
   run:
     - pint >=0.24.4,<0.25.0
     - pydantic-core >=2.23.0,<3.0.0
